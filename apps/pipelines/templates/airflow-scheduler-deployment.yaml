@@ -75,6 +75,8 @@ spec:
               value: "360"
             - name: AIRFLOW__CORE__DAG_FILE_PROCESSOR_TIMEOUT
               value: "360"
+            - name: GOOGLE_KNESSET_EVENTS_CALENDAR_ID
+              value: "c_74246b17bb10a01237edf2423055773c51c94a114f2d84c8772addd46729f802@group.calendar.google.com"
           volumeMounts:
             - name: airflow-home
               mountPath: /var/airflow
