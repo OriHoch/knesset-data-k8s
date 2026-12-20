@@ -1,2 +1,2 @@
-airflowImage: ghcr.io/hasadna/knesset-data-pipelines/knesset-data-pipelines-airflow:a34ffb4c6a900cb806a1b03a835165aa903fc324
-image: ghcr.io/hasadna/knesset-data-pipelines/knesset-data-pipelines-legacy:a34ffb4c6a900cb806a1b03a835165aa903fc324
+airflowImage: ghcr.io/hasadna/knesset-data-pipelines/knesset-data-pipelines-airflow:6a42c77b548184aefe7d265f73c05f5f7326764a
+image: ghcr.io/hasadna/knesset-data-pipelines/knesset-data-pipelines-legacy:6a42c77b548184aefe7d265f73c05f5f7326764a
